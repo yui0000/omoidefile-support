@@ -1,44 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Memory File (おもいでファイル)</title>
+  <script>
+    // 端末の言語が日本語でなければ、その言語のページへ移る(URL に lang= がある時は移らない)
+    (function () {
+      if (/[?&]lang=/.test(location.search)) return;
+      var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+      if (!l || /^ja(-|$)/.test(l)) return;
+      var s = /^ko(-|$)/.test(l) ? 'ko' : /^zh(-|$)/.test(l) ? 'zh-Hant' : 'en';
+      location.replace('privacy-' + s + '.html' + location.hash);
+    })();
+  </script>
+  <title>プライバシーポリシー - おもいでファイル</title>
   <style>
     body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 24px; color: #333; line-height: 1.7; }
     h1 { font-size: 24px; }
     h2 { font-size: 18px; margin-top: 32px; }
+    .lang { font-size: 14px; color: #666; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p>Last updated: December 1, 2026</p>
+  <p class="lang">日本語 ・ <a href="privacy-en.html">English</a> ・ <a href="privacy-ko.html">한국어</a> ・ <a href="privacy-zh-Hant.html">繁體中文</a></p>
+  <h1>プライバシーポリシー</h1>
+  <p>最終更新日: 2026年12月8日</p>
 
-  <h2>Information We Collect</h2>
-  <p>Memory File (おもいでファイル) does not collect any personal information. The app does not use accounts, analytics, advertising, or tracking, and no data is transmitted to any external server.</p>
+  <h2>収集する情報</h2>
+  <p>おもいでファイルは、個人情報を収集しません。アカウント・アクセス解析・広告・トラッキングは使っておらず、外部のサーバーにデータを送ることはありません。</p>
 
-  <h2>Camera</h2>
-  <p>The app uses your device's camera to take photos and short videos (up to 5 seconds) with the disposable camera, to scan paper tickets, and to take photos for stickers. Location information is not recorded in your photos or videos.</p>
-  <h2>Microphone</h2>
-  <p>The app uses the microphone only while you record a short video with the disposable camera, to record its sound. The microphone is not used for photos. If you do not allow microphone access, videos are recorded without sound. The sound is stored only in the video on your device.</p>
+  <h2>カメラ</h2>
+  <p>カメラは、使い捨てカメラで写真と短い動画(5秒まで)を撮る・紙のチケットをスキャンする・ステッカーにする写真を撮るために使います。撮った写真や動画に位置情報は記録しません。</p>
 
-  <h2>Photo Library</h2>
-  <p>The app requests photo library access to save the photos and videos you develop (and, if you turn it on in Settings, the original photos and videos without the filter), and to save scrapbook pages as images. When you choose "Save All" for a roll, the app may ask for full access only to create an album for each roll; if you do not allow it, the photos are saved without an album.</p>
-  <p>When you use "Reprint", make a sticker, or add a photo to a ticket you make, you choose photos with the system photo picker, and the app receives only the photos you select. The app does not use location information, and the images it creates do not contain location information.</p>
+  <h2>マイク</h2>
+  <p>マイクは、使い捨てカメラで短い動画を撮っている間だけ、音を録るために使います。写真を撮る時には使いません。マイクへのアクセスを許可しない場合は、音なしで動画を撮ります。音は、端末の中の動画にだけ保存します。</p>
 
-  <h2>Ticket Scanning and Stickers</h2>
-  <p>Ticket scanning (Apple's document scanner) and cutting out stickers (Apple's Vision framework) run entirely on your device. Images are not sent anywhere.</p>
+  <h2>写真</h2>
+  <p>写真へのアクセスは、現像した写真と動画(設定でオンにした時は、フィルターをかける前の元の写真と動画も)を保存するため、またスクラップブックのページを画像として保存するために求めます。フィルムの「すべて保存」を選んだ時は、フィルムごとのアルバムを作るためだけに、フル アクセスを求めることがあります。許可しない場合は、アルバムを作らずに保存します。</p>
+  <p>焼き直し・ステッカー作り・作るチケットへの写真の追加では、iOS の写真を選ぶ画面を使い、アプリが受け取るのは選んだ写真だけです。アプリは位置情報を使わず、アプリで作った画像にも位置情報は入りません。</p>
 
-  <h2>Data Stored in the App</h2>
-  <p>Your files, tickets, stickers, memos, scrapbook pages, and rolls are kept only in the app's own storage on this device. They are excluded from iCloud backup, are never uploaded or shared with third parties, and are removed when you delete the app. They are not transferred when you change devices. Photos you have saved to the Photos app remain there.</p>
+  <h2>チケットのスキャンとステッカー</h2>
+  <p>チケットのスキャン(Apple の書類スキャン)とステッカーの切り抜き(Apple の Vision フレームワーク)は、すべて端末の中で行います。画像をどこかへ送ることはありません。</p>
 
-  <h2>Settings</h2>
-  <p>Your settings are stored only on your device.</p>
+  <h2>アプリ内に保存するもの</h2>
+  <p>ファイル・チケット・ステッカー・メモ・スクラップブックのページ・フィルムは、この端末のアプリ専用の保存場所にだけ保存します。iCloud のバックアップには含まれず、アップロードや第三者への提供は行いません。アプリを削除すると消え、機種変更でも引き継がれません。写真アプリに保存した写真はそのまま残ります。</p>
 
-  <h2>Third-Party Services</h2>
-  <p>The app uses Apple's StoreKit for the free trial and in-app purchase, and to show other apps by the same developer on the App Store. Apple's privacy policy applies to these services.</p>
+  <h2>設定</h2>
+  <p>設定は、端末の中にだけ保存します。</p>
 
-  <h2>Contact</h2>
-  <p>If you have any questions, please contact us at: <a href="mailto:yu.yu.app.suport+omoidefile@outlook.jp">yu.yu.app.suport+omoidefile@outlook.jp</a></p>
+  <h2>外部のサービス</h2>
+  <p>無料のお試し・アプリ内課金・コードの引き換えと、同じ開発者のほかのアプリを App Store で表示するために、Apple の StoreKit を使います。これらには Apple のプライバシーポリシーが適用されます。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>ご不明な点は、以下のメールアドレスまでご連絡ください: <a href="mailto:yu.yu.app.suport+omoidefile@outlook.jp">yu.yu.app.suport+omoidefile@outlook.jp</a></p>
 </body>
 </html>
